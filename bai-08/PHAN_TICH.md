@@ -64,4 +64,4 @@ Phiên bản Python, máy đo: Python `3.14.5`, Máy đo: CPU `12th Gen Intel(R)
 
 **Lựa chọn và lý do:**
 
-Chọn giải pháp 2 vì có độ phức tạp chỉ có O(n), nenen tốc độ xử lý tốt hơn, code nhìn gọn dễ hiểu hơn khi chỉ cần áp dụng append và pop, lại còn gần kiến thức bài trc, quá đã òi
+Chọn giải pháp 2 vì có độ phức tạp chỉ có O(n), nên tốc độ xử lý tốt hơn, code nhìn gọn dễ hiểu hơn khi chỉ cần áp dụng append và pop, lại còn gần kiến thức bài trc, quá đã òi
